@@ -9,7 +9,7 @@ set -euo pipefail
 # Renovate updates the commit monthly. The commit fixes the content of the
 # files. If MaxMind changes a value the tests use, tests/integration/run.sh fails.
 # renovate: maxmind-db
-COMMIT=c454a21f31fd17f2843f16094e9afb3a14a42078
+COMMIT=200c381ff20cc8b9f1a7ea803619ef1c1ac2bf4e
 DIR="$(cd "$(dirname "$0")" && pwd)/databases"
 NAMES=(GeoLite2-ASN-Test.mmdb GeoLite2-City-Test.mmdb GeoLite2-Country-Test.mmdb)
 
