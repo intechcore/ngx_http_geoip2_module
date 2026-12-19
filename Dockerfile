@@ -24,7 +24,7 @@ ARG NGINX_IMAGE=nginx:1.31.11-trixie@sha256:0a5607714d7a6d59ae5bd5fed951d93c0c2f
 # renovate: branch=mainline nginx
 ARG NGINX_ALPINE_IMAGE=nginx:1.31.11-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
 # renovate: branch=stable nginx
-ARG NGINX_STABLE_IMAGE=nginx:1.30.9-trixie@sha256:4ae8e7915c1090d5ee53327d3cad10c255241d02a7762925186176f579159cbf
+ARG NGINX_STABLE_IMAGE=nginx:1.30.9-trixie@sha256:3508df23153424cf64ca32ea1a575548c3a3d0a5e4c9172f4f08f7226f548f13
 # renovate: branch=stable nginx
 ARG NGINX_STABLE_ALPINE_IMAGE=nginx:1.30.9-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
 
